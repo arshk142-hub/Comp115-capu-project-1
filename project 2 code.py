@@ -38,7 +38,24 @@ class StudyBot:
                 "Let's break your assignment into smaller tasks.",
                 "Would you like help planning your assignment?"
             ],
+            
+            "quiz" : [
+                  "When do you have your quiz?",
+                  "Have your studied for it yet?",
+                  " It helps to review your notes.",
+            ],
 
+            "lab" : [
+                "When is your lab?"
+                "Try doing some practice questions."
+                "Don't forget about unit tests and assert statements."
+            ],
+              "project" : [
+                   "When is your project due?",
+                   "how far along are you with it?",
+                   " remember to take it one step at a time",
+                
+            ],
             "motivation": [
                 "Every small step brings you closer to your goal!",
                 "You don't need to be perfect. Just keep making progress.",
@@ -89,7 +106,7 @@ class StudyBot:
         self.keywords = {
             "exam": ["exam", "test", "quiz"],
             "stress": ["stress", "stressed", "worried", "anxious"],
-            "python": ["python", "coding", "programming"],
+            "python": ["python", "coding", "programming","lab"],
             "assignment": ["assignment", "homework", "project"],
             "motivation": ["motivation", "motivated", "lazy", "tired"],
             "time": ["time", "timetable", "schedule", "deadline"],
